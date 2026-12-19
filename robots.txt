@@ -4,4 +4,4 @@ Allow: /
 # responses say noindex, and a crawler only sees that if it may fetch them. A disallowed URL
 # that is linked somewhere can still be listed by its address alone.
 
-Sitemap: https://riofoodplan.com/sitemap.xml
+Sitemap: https://riofoodintolerance.com/sitemap.xml

@@ -9,19 +9,19 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/app/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/app/favicon-64.png">
 <link rel="apple-touch-icon" href="/assets/app/apple-touch-icon.png">
-<link rel="canonical" href="https://riofoodplan.com/support.html">
+<link rel="canonical" href="https://riofoodintolerance.com/support.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rio">
 <meta property="og:title" content="Support — Rio">
 <meta property="og:description" content="Questions about Rio? Email us or send a note through the support form.">
-<meta property="og:url" content="https://riofoodplan.com/support.html">
-<meta property="og:image" content="https://riofoodplan.com/assets/app/og-image.png">
+<meta property="og:url" content="https://riofoodintolerance.com/support.html">
+<meta property="og:image" content="https://riofoodintolerance.com/assets/app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Support — Rio">
 <meta name="twitter:description" content="Questions about Rio? Email us or send a note through the support form.">
-<meta name="twitter:image" content="https://riofoodplan.com/assets/app/og-image.png">
+<meta name="twitter:image" content="https://riofoodintolerance.com/assets/app/og-image.png">
 <script type="text/javascript" charset="UTF-8" src="https://cookie-script.com/s/33f252d2696c26ea96323f355382a3fb.js"></script>
 <!-- GA4 (G-BCPC4NGBF8) — blocked until CookieScript "performance" consent -->
 <script type="text/plain" data-cookiescript="accepted" data-cookiecategory="performance" src="https://www.googletagmanager.com/gtag/js?id=G-BCPC4NGBF8"></script>
@@ -108,7 +108,7 @@ footer{background:var(--text);color:#D9CFC6;padding:48px 0 40px;font-size:14.5px
       <span class="kicker">Support</span>
       <h2>Questions or feedback? <em class="accent">We’re here</em>.</h2>
       <p class="lede">Tell us anything — a bug, an idea, a food we’re missing. A real person reads every message and gets back to you.</p>
-      <a class="support-mail" id="emailLink" href="mailto:hello@riofoodplan.com?subject=Rio%20support">hello@riofoodplan.com&nbsp;→</a>
+      <a class="support-mail" id="emailLink" href="mailto:hello@riofoodintolerance.com?subject=Rio%20support">hello@riofoodintolerance.com&nbsp;→</a>
       <form class="support-form" id="supportForm" novalidate>
         <input type="hidden" name="access_key" value="7173929a-f73d-4103-9629-53297bfec86c">
         <input type="hidden" name="subject" value="New Rio support message">
@@ -134,7 +134,7 @@ footer{background:var(--text);color:#D9CFC6;padding:48px 0 40px;font-size:14.5px
         <a href="impressum.html">Impressum</a>
         <a href="https://www.instagram.com/rio_foodplan/" target="_blank" rel="noopener">Instagram</a>
       </div>
-      <div><a href="mailto:hello@riofoodplan.com" style="color:#F5D4A3;text-decoration:none">hello@riofoodplan.com</a></div>
+      <div><a href="mailto:hello@riofoodintolerance.com" style="color:#F5D4A3;text-decoration:none">hello@riofoodintolerance.com</a></div>
     </div>
     <p class="copyright">© 2026 Soba Apps · Berlin</p>
   </div>
@@ -149,7 +149,7 @@ footer{background:var(--text);color:#D9CFC6;padding:48px 0 40px;font-size:14.5px
   const emailLink = document.getElementById('emailLink');
   if (emailLink) {
     emailLink.addEventListener('click', function(e){
-      const w = window.open('https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=hello@riofoodplan.com&su=Rio%20support', 'gmailCompose', 'width=600,height=680,noopener');
+      const w = window.open('https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=hello@riofoodintolerance.com&su=Rio%20support', 'gmailCompose', 'width=600,height=680,noopener');
       if (w) { e.preventDefault(); w.focus(); }
     });
   }
@@ -167,7 +167,7 @@ footer{background:var(--text);color:#D9CFC6;padding:48px 0 40px;font-size:14.5px
       else { throw new Error(json.message || 'send failed'); }
     } catch (err) {
       btn.textContent = label; btn.disabled = false;
-      alert('Sorry, that didn\'t go through. Please email hello@riofoodplan.com directly.');
+      alert('Sorry, that didn\'t go through. Please email hello@riofoodintolerance.com directly.');
     }
   });
 })();

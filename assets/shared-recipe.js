@@ -26,7 +26,7 @@
  if(!/^[a-f0-9]{48}$/.test(token??'')){fail(true);return;}
  // The static page: the Smart App Banner's «Open» hands Rio this page's address, as on the rendered page
  // (Safari may read the banner before this runs; then it opens Rio without the address).
- if(kind==='recipe'){const banner=document.querySelector?.('meta[name="apple-itunes-app"]');if(banner)banner.setAttribute('content','app-id=6791933098, app-argument=https://riofoodplan.com/r/'+token);}
+ if(kind==='recipe'){const banner=document.querySelector?.('meta[name="apple-itunes-app"]');if(banner)banner.setAttribute('content','app-id=6791933098, app-argument=https://riofoodintolerance.com/r/'+token);}
  const bootstrap=document.querySelector('#shared-bootstrap');
  const initial=bootstrap?JSON.parse(bootstrap.textContent):null;
  const endpoint=initial?.endpoint??('https://ctewtltiwdhjbgcushzu.supabase.co/functions/v1/'+(kind==='recipe'?'share-page':'share-list')+'?token='+token);
@@ -96,7 +96,7 @@
     const t=typeof item.recipe_token==='string'&&/^[a-f0-9]{48}$/.test(item.recipe_token)?item.recipe_token:null;
     const raw=item.image_url,image=typeof raw==='string'&&rioPublicImage(raw)&&!instagramImage(raw)&&(t||!sharedCopy(raw))?new URL(raw).href:null;
     const slot=typeof item.slot_name==='string'&&item.slot_name.trim()?item.slot_name.trim():typeof item.slot_type==='string'&&item.slot_type!=='unspecified'?item.slot_type[0].toUpperCase()+item.slot_type.slice(1):'';
-    return {eyebrow:slot,title:String(item.title??''),servings:servingsText(item.servings),image,href:t?'https://riofoodplan.com/r/'+t:null};
+    return {eyebrow:slot,title:String(item.title??''),servings:servingsText(item.servings),image,href:t?'https://riofoodintolerance.com/r/'+t:null};
    });
    return {id,title:weekdayNames[(date.getUTCDay()+6)%7]+' '+date.getUTCDate(),dishes};
   });
@@ -110,7 +110,7 @@
  function menuModel(row){
   const dishes=(Array.isArray(row?.items)?row.items:[]).filter(x=>x&&typeof x==='object'&&typeof x.title==='string'&&x.title.trim()).map(x=>({
    title:String(x.title),servings:servingsText(x.servings),image:typeof x.image_url==='string'&&rioPublicImage(x.image_url)&&!instagramImage(x.image_url)?new URL(x.image_url).href:null,
-   href:typeof x.recipe_token==='string'&&/^[a-f0-9]{48}$/.test(x.recipe_token)?'https://riofoodplan.com/r/'+x.recipe_token:null}));
+   href:typeof x.recipe_token==='string'&&/^[a-f0-9]{48}$/.test(x.recipe_token)?'https://riofoodintolerance.com/r/'+x.recipe_token:null}));
   const list=row?.list&&typeof row.list==='object'&&Array.isArray(row.list.items)?row.list:null;
   const dates=menuDates(row?.period_start,row?.period_end),title=typeof row?.title==='string'&&row.title.trim()?row.title.trim():dates;
   return {title,dates,count:dishes.length,photos:dishes.map(d=>d.image).filter(Boolean).slice(0,3),dishes,
